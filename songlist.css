@@ -1,0 +1,40 @@
+.heading{
+    color:#440E44;
+    transition: 0.3s;
+}
+
+.heading:hover{
+    color: Dark greyblue;
+    text-shadow: 0 0 10px #c4a2a0;
+}
+
+body{
+    font-family: "Outfit", sans-serif;
+    background-image:-webkit-gradient(#b68a8a);
+}
+hr{
+    height: 2px;
+    background-color: #ccc5c4;
+    border: none;
+}
+
+img{
+    border: 10px solid #9e7e7e;
+}
+
+img:hover{
+    border-radius: 10%;
+}
+
+h1, h2 {
+    font-family: "Black Ops One", cursive;
+}
+
+h1.heading:hover{
+    color: #9b6666;
+    text-shadow: 0 0 10px #ecb4b0;
+}
+
+li{
+    list-style:unset;
+}
